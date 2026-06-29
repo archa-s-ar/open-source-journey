@@ -3,7 +3,7 @@
 
 # 🌍 Open Source Journey
 
-![Merged PRs](https://img.shields.io/badge/Merged%20PRs-9+-brightgreen)
+![Merged PRs](https://img.shields.io/badge/Merged%20PRs-9-brightgreen)
 ![Projects](https://img.shields.io/badge/Projects-5-blue)
 ![Open Source Since](https://img.shields.io/badge/Open%20Source-Since%20May%202026-orange)
 
@@ -27,7 +27,7 @@ This repository serves as a central place to document my open-source contributio
 
 | Metric               |    Count |
 | -------------------- | -------: |
-| Merged Pull Requests |       10 |
+| Merged Pull Requests |       09 |
 | Active Pull Requests |        0 |
 | Projects Contributed |        5 |
 | Open Source Since    | May 2026 |
