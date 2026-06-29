@@ -27,8 +27,8 @@ This repository serves as a central place to document my open-source contributio
 
 | Metric               |    Count |
 | -------------------- | -------: |
-| Merged Pull Requests |       9+ |
-| Active Pull Requests |        1 |
+| Merged Pull Requests |       10 |
+| Active Pull Requests |        0 |
 | Projects Contributed |        5 |
 | Open Source Since    | May 2026 |
 
@@ -46,7 +46,7 @@ This repository serves as a central place to document my open-source contributio
 | **DevEvent Tracker**    | Built Create Event page with React Hook Form, Zod validation, and improved UX                   | React, TypeScript, Tailwind CSS | [#14](https://github.com/niharika-mente/DevEvent_Tracker/pull/14) |    ✅    |
 | **Product Store**       | Homepage redesign, footer, navbar, and UI enhancements                                          | React, Chakra UI                | [#63](https://github.com/niharika-mente/Product-Store/pull/63)    |    ✅    |
 | **ParkFinder**          | Interactive footer actions with improved user experience                                        | HTML, CSS, JavaScript           | [#39](https://github.com/imanchalsingh/parkfinder/pull/39)        |    ✅    |
-| **E-commerce**          | Updated README and repository structure documentation                                           | Markdown                        | [#318](https://github.com/AnthropicBots/E-commerce/pull/318)      | 🟡 Open |
+| **E-commerce**          | Updated README and repository structure documentation                                           | Markdown                        | [#318](https://github.com/AnthropicBots/E-commerce/pull/318)      | ✅  |
 
 ---
 
